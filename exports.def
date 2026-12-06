@@ -1,0 +1,5 @@
+LIBRARY po3_Tweaks
+EXPORTS
+    GetFormEditorID
+    SKSEPlugin_Query
+    SKSEPlugin_Load
